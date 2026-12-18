@@ -1,0 +1,12 @@
+export { default as TerminalHero } from './TerminalHero';
+export { default as WhoamiSection } from './WhoamiSection';
+export { default as GitLogSection } from './GitLogSection';
+export { default as EducationSection } from './EducationSection';
+export { default as ResumeViewerSection } from './ResumeViewerSection';
+export { default as PipelineSection } from './PipelineSection';
+export { default as ProjectsSection } from './ProjectsSection';
+export { default as StackSection } from './StackSection';
+export { default as RecordsSection } from './RecordsSection';
+export { default as TelemetrySection } from './TelemetrySection';
+export { default as ShellContactSection } from './ShellContactSection';
+export { default as BlogSection } from './BlogSection';
