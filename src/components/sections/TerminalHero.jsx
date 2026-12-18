@@ -47,8 +47,8 @@ export default function TerminalHero({ onNavigate }) {
             <span className="live-dot" /> {(D.portfolioName || D.name).toUpperCase()} · QA & DEV
           </div>
 
-          <h1 className="glitch" data-text="RANJIT JAISWAL">
-            RANJIT<br />
+          <h1 className="glitch" data-text="RANJIT KUMAR JAISWAL">
+            RANJIT KUMAR<br />
             <span className="accent">JAISWAL</span>
           </h1>
 

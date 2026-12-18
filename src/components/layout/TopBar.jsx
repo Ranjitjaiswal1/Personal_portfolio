@@ -190,7 +190,7 @@ export default function TopBar({ onNavigate, onOpenPalette }) {
           <button
             onClick={onOpenPalette}
             className="kbd-btn search-trigger-btn"
-            title="Search Ranjit Jaiswal Portfolio (Ctrl+K)"
+            title="Search Ranjit Kumar Jaiswal Portfolio (Ctrl+K)"
             aria-label="Open Search Command Palette"
           >
             <img

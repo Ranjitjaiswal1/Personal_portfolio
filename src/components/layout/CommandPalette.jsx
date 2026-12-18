@@ -16,19 +16,19 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
       icon: '👤',
       hasAvatar: true,
       tag: 'FEATURED',
-      keywords: 'ranjit jaiswal portfolio photo picture image profile about whoami iiit sonipat qa developer',
+      keywords: 'ranjit kumar jaiswal portfolio photo picture image profile about whoami iiit sonipat qa developer',
       action: () => onNavigate('top'),
     },
     {
       type: 'photo',
       id: 'photo-card',
-      title: `View Ranjit Jaiswal's High-Res Portrait & ID`,
+      title: `View Ranjit Kumar Jaiswal's High-Res Portrait & ID`,
       subtitle: `Verified profile photo (ranjit-profile.jpg) · Cyber Sapphire Edition`,
       hint: '/ranjit-profile.jpg',
       icon: '🖼️',
       hasAvatar: true,
       tag: 'PHOTO',
-      keywords: 'photo pic image avatar face portrait ranjit jaiswal picture',
+      keywords: 'photo pic image avatar face portrait ranjit kumar jaiswal picture',
       action: () => window.open(D.photo, '_blank'),
     },
     {
@@ -133,7 +133,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
     {
       type: 'action',
       id: 'resume-pdf',
-      title: `Download Ranjit Jaiswal's QA Resume (PDF)`,
+      title: `Download Ranjit Kumar Jaiswal's QA Resume (PDF)`,
       subtitle: `Complete resume with academic credentials, skills, and projects`,
       hint: '/resume.pdf',
       icon: '📄',
@@ -149,7 +149,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
       hint: 'linkedin.com/in/ranjit-kumar-jaiswal',
       icon: '💼',
       tag: 'SOCIAL',
-      keywords: 'linkedin connect network professional profile ranjit jaiswal',
+      keywords: 'linkedin connect network professional profile ranjit kumar jaiswal',
       action: () => window.open(D.linkedin, '_blank', 'noopener,noreferrer'),
     },
     {
@@ -178,7 +178,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
       type: 'action',
       id: 'phone-act',
       title: `Call / WhatsApp: ${D.phone}`,
-      subtitle: `Direct communication line with Ranjit Jaiswal`,
+      subtitle: `Direct communication line with Ranjit Kumar Jaiswal`,
       hint: D.phone,
       icon: '📞',
       tag: 'CONTACT',
@@ -241,7 +241,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
   if (!isOpen) return null;
 
   return (
-    <div className="pal-back" onClick={onClose} role="dialog" aria-modal="true" aria-label="Search Ranjit Jaiswal Portfolio">
+    <div className="pal-back" onClick={onClose} role="dialog" aria-modal="true" aria-label="Search Ranjit Kumar Jaiswal Portfolio">
       <div className="pal panel" onClick={(e) => e.stopPropagation()} onKeyDown={handleKeyDown}>
         
         {/* Prominent Search Header with Ranjit's Photo & Verified Badge */}
@@ -249,7 +249,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
           <div className="pal-avatar-container">
             <img
               src={D.photo}
-              alt="Ranjit Jaiswal Portfolio"
+              alt="Ranjit Kumar Jaiswal Portfolio"
               className="pal-user-avatar"
               onError={(e) => {
                 e.currentTarget.onerror = null;
@@ -334,8 +334,8 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
               setQuery(e.target.value);
               setSelectedIndex(0);
             }}
-            placeholder='Search "Ranjit Jaiswal Portfolio", photo, projects, skills...'
-            aria-label="Search Ranjit Jaiswal Portfolio"
+            placeholder='Search "Ranjit Kumar Jaiswal Portfolio", photo, projects, skills...'
+            aria-label="Search Ranjit Kumar Jaiswal Portfolio"
             spellCheck="false"
             autoComplete="off"
           />
@@ -357,7 +357,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
             <div className="pal-spotlight-inner">
               <img
                 src={D.photo}
-                alt="Ranjit Jaiswal"
+                alt="Ranjit Kumar Jaiswal"
                 className="pal-spotlight-img"
                 onError={(e) => {
                   e.currentTarget.onerror = null;
@@ -415,7 +415,7 @@ export default function CommandPalette({ isOpen, onClose, onNavigate }) {
                   {item.hasAvatar ? (
                     <img
                       src={D.photo}
-                      alt="Ranjit Jaiswal"
+                      alt="Ranjit Kumar Jaiswal"
                       className="pal-item-avatar"
                       onError={(e) => {
                         e.currentTarget.onerror = null;

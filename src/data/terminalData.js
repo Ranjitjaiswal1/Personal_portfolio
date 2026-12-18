@@ -1,7 +1,7 @@
 export const D = {
   name: "Ranjit Kumar Jaiswal",
-  shortName: "Ranjit Jaiswal",
-  portfolioName: "Ranjit Jaiswal Portfolio",
+  shortName: "Ranjit Kumar Jaiswal",
+  portfolioName: "Ranjit Kumar Jaiswal Portfolio",
   handle: "ranjit",
   host: "iiit-workstation",
   role: "UI/UX Testing Analyst · Software Dev & QA",
